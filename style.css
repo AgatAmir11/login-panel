@@ -1,0 +1,140 @@
+/* ریست */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://images.unsplash.com/photo-1763607058547-bbb9689bbb30?q=80&w=715&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+}
+
+/* بک‌گراند جنگل */
+.background {
+    width: 900px;
+    height: 500px;
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* باکس شیشه‌ای */
+.glass-box {
+    width: 340px;
+    padding: 30px 25px;
+
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+
+    color: white;
+    text-align: center;
+}
+
+/* عنوان */
+.title {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* باکس ورودی */
+.input-box {
+    width: 100%;
+    height: 45px;
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    padding-left: 40px;
+
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.35);
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(5px);
+
+    color: white;
+    font-size: 15px;
+
+    outline: none;
+}
+
+.input-box input::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+/* آیکون داخل ورودی */
+.input-box .icon {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: white;
+}
+
+/* گزینه‌ها */
+.options {
+    margin: 10px 0 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.options a {
+    color: #fff;
+    text-decoration: none;
+    opacity: 0.9;
+}
+
+.options a:hover {
+    opacity: 1;
+}
+
+/* دکمه */
+.login-btn {
+    width: 100%;
+    padding: 12px 0;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(5px);
+
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #222;
+
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: rgba(255, 255, 255, 0.7);
+}
+
+/* متن پایینی */
+.register {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.register a {
+    color: #fff;
+    text-decoration: none;
+}
