@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> Login Panel</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <main class="page">
+    <div class="box"> <!-- والد: مربعی که hover میشه -->
+      <div class="glow"></div> <!-- pseudo glow layer (برای مرورگرهای قدیمی این لایه مفیده) -->
+
+      <div class="card"> <!-- قسمت داخلی که بزرگ میشه -->
+        <header class="card-head">
+          <i class="fa-solid fa-heart"></i>
+          <span>LOGIN</span>
+          <i class="fa-solid fa-volume-high"></i>
+        </header>
+
+        <form class="login" action="#" aria-label="login form">
+          <input type="text" placeholder="username" autocomplete="username" />
+          <input type="password" placeholder="password" autocomplete="current-password" />
+          <button class="btn" type="submit">sign in</button>
+
+          <div class="links">
+            <a href="#">forget password</a>
+            <a href="#" class="signup">sign up</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
